@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" rx="92" fill="#F2C14E"/>
+  <path d="M0 428L148 286l92 81 107-156 253 217v172H0z" fill="#155B45" opacity=".96"/>
+  <path d="M0 495l164-123 88 70 126-105 222 164v99H0z" fill="#0B382E" opacity=".9"/>
+  <rect x="70" y="64" width="460" height="230" rx="44" fill="#FFF8DD"/>
+  <text x="300" y="170" text-anchor="middle" fill="#183B31" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="78" font-weight="800" letter-spacing="8">重庆</text>
+  <text x="300" y="260" text-anchor="middle" fill="#D74732" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="78" font-weight="800" letter-spacing="8">更新</text>
+</svg>
